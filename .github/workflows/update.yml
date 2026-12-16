@@ -23,6 +23,9 @@ jobs:
         run: |
           nix shell nixpkgs#jq nixpkgs#curl --command ./scripts/update.sh
 
+      - name: Allow unprivileged user namespaces (needed by bwrap FHS env)
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
       - name: Check for changes and verify build
         id: check
         run: |
