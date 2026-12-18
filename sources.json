@@ -1,17 +1,17 @@
 {
-  "version": "1.0.21.1044502611",
+  "version": "1.0.24.1047115588",
   "platforms": {
     "x86_64-linux": {
       "url": "https://dl.google.com/workspace-cli/linux/gwscli",
-      "hash": "sha256-f1Ph42dUeLXsVRxBcds+t1a8qaPNaLFAw8oUxDTdZgQ="
+      "hash": "sha256-DfUjBIlJinOYP94/FnEGjoAb7iHvk/xk3G4YbJAvAVA="
     },
     "aarch64-linux": {
       "url": "https://dl.google.com/workspace-cli/linux_arm64/gwscli",
-      "hash": "sha256-0PwgTx1U11aipz+5S5oQa4m80NeOTRDbOmvaqQYgxV8="
+      "hash": "sha256-700lZci+ZOGKx9BWAdlqzhIHXfKBrPalXlW0jlSJ+84="
     },
     "aarch64-darwin": {
       "url": "https://dl.google.com/workspace-cli/macos_silicon/gwscli",
-      "hash": "sha256-YOHU1CyLLJwzUkkKqY9oi6mqauUARckUIYf3zkUo128="
+      "hash": "sha256-opM0HOKm5L3n3eA6uff5TkoZgbdXjpASOGTqniLOcRc="
     }
   },
   "assets": {
